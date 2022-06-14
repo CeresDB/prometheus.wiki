@@ -23,4 +23,8 @@ go build ./cmd/prometheus
 
 # How
 CeresDB add some glue code inside Prometheus to communicate with it.
-<img width="855" alt="image" src="https://user-images.githubusercontent.com/3848910/173349145-d66be65c-4b3d-4b9b-853d-7919d6f5c583.png">
+
+The main reason why CeresDB doesn't choose [remote read interface](https://prometheus.io/docs/prometheus/latest/storage/#remote-storage-integrations) is its poor performance. Being unable to pushdown functions, it may load lots of metrics into Prometheus.
+
+![Untitled](https://user-images.githubusercontent.com/3848910/173467787-cf5c0424-4c1b-4143-99a4-f4b325b860bd.jpg)
+
