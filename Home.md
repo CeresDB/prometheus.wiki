@@ -11,7 +11,7 @@ go build ./cmd/prometheus
 ## Run
 1. Start [ceresdb server](https://github.com/ceresdb/ceresdb#get-started) 
 2. Start prometheus server
-3. `/api/v1/query` `/api/v1/query_range` will automatically query data in ceresdb server via custom remote query api.
+3. `/api/v1/query` `/api/v1/query_range` will automatically query data in ceresdb via remote query api.
 
 # Config
 | var                    | meaning                                | default |
@@ -25,7 +25,7 @@ go build ./cmd/prometheus
 # How
 CeresDB add some glue code inside Prometheus to communicate with it.
 
-The main reason why CeresDB doesn't choose [remote read interface](https://prometheus.io/docs/prometheus/latest/storage/#remote-storage-integrations) is its poor performance. Being unable to pushdown functions, it may load lots of metrics into Prometheus.
+The main reason why CeresDB doesn't choose [remote read interface](https://prometheus.io/docs/prometheus/latest/storage/#remote-storage-integrations) directly is its poor performance. Being unable to pushdown functions, it may load lots of metrics into Prometheus.
 
 ![Untitled](https://user-images.githubusercontent.com/3848910/173467787-cf5c0424-4c1b-4143-99a4-f4b325b860bd.jpg)
 
