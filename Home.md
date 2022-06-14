@@ -1,13 +1,14 @@
 Welcome to the prometheus on CeresDB wiki!
+# GETTING STARTED
 
-# Build
+## Build
 ```
 git clone git@github.com:CeresDB/prometheus.git && cd prometheus
 git branch ceresdb
 go build ./cmd/prometheus
 ```
 
-# Run
+## Run
 1. Start [ceresdb server](https://github.com/ceresdb/ceresdb#get-started) 
 2. Start prometheus server
 3. `/api/v1/query` `/api/v1/query_range` will automatically query data in ceresdb server via custom remote query api.
