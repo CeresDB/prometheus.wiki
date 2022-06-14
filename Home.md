@@ -1,4 +1,7 @@
 Welcome to the prometheus on CeresDB wiki!
+
+This forked version in based on prometheus 2.23.1, main branch is `ceresdb`.
+
 # GETTING STARTED
 
 ## Build
