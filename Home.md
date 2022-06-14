@@ -28,7 +28,9 @@ go build ./cmd/prometheus
 # How
 CeresDB add some glue code inside Prometheus to communicate with it.
 
-The main reason why CeresDB doesn't choose [remote read interface](https://prometheus.io/docs/prometheus/latest/storage/#remote-storage-integrations) directly is its poor performance. Being unable to pushdown functions, it may load lots of metrics into Prometheus.
+The main reason why CeresDB doesn't choose [remote read interface](https://prometheus.io/docs/prometheus/latest/storage/#remote-storage-integrations) directly is its poor extensibility. 
+- Function in [ReadHints](https://github.com/ceresdb/prometheus/blob/16bcbdaac510f1e5be7e532f7060a8a6f95e05d5/prompb/types.proto#L88) can only be a string, this limit its adoption
+- Besides, `eval` inside engine knows nothing about function pushdown, so functions may be evaluated twice which produces wrong result.
 
 ![Untitled](https://user-images.githubusercontent.com/3848910/173467787-cf5c0424-4c1b-4143-99a4-f4b325b860bd.jpg)
 
