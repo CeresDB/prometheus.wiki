@@ -2,7 +2,7 @@ Welcome to the prometheus on CeresDB wiki!
 
 # Build
 ```
-git@github.com:CeresDB/prometheus.git
+git clone git@github.com:CeresDB/prometheus.git && cd prometheus
 git branch ceresdb
 go build ./cmd/prometheus
 ```
