@@ -14,7 +14,7 @@ go build ./cmd/prometheus
 ## Run
 1. Start [ceresdb server](https://github.com/ceresdb/ceresdb#get-started) 
 2. Start prometheus server
-3. `/api/v1/query` `/api/v1/query_range` will automatically query data in ceresdb via remote query api.
+3. `/api/v1/query` `/api/v1/query_range` will automatically query data in ceresdb via extended remote query api.
 
 # Config
 | var                    | meaning                                | default |
