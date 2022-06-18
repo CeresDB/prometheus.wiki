@@ -28,7 +28,7 @@ go build ./cmd/prometheus
 # How
 Prometheus's [remote read interface](https://prometheus.io/docs/prometheus/latest/storage/#remote-storage-integrations) is designed for external storage integration, CeresDB support this. 
 
-However, remote read is inefficient due to its poor extensibility in large scale environment for reasons below:
+However, remote read is inefficient due to its poor extensibility in large scale distributed environment for reasons below:
 - Function in [ReadHints](https://github.com/ceresdb/prometheus/blob/16bcbdaac510f1e5be7e532f7060a8a6f95e05d5/prompb/types.proto#L88) can only be a string, which mean only one function can be pushdown at a time.
 - Besides, `eval` inside engine knows nothing about function pushdown, so functions may be evaluated twice(one in remote storage, the other in Prometheus), which produces wrong result.
 
