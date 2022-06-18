@@ -37,3 +37,5 @@ Due to reasons above, CeresDB support another integration:
 
 ![Untitled](https://user-images.githubusercontent.com/3848910/173467787-cf5c0424-4c1b-4143-99a4-f4b325b860bd.jpg)
 
+CeresDB will implement frequent used functions(eg rate/sum) so those can be pushdown. In this way CeresDB could generate a distributed PromQL query plan to fully utilize system resources for higher performance.
+
